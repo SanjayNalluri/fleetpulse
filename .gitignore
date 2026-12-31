@@ -1,0 +1,20 @@
+# Go
+*.exe
+*.test
+/backend/server
+/backend/simulator
+
+# Node
+node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editors / tools
+.vscode/
+.idea/
+.claude/
+.agents/
