@@ -6,7 +6,7 @@ FleetPulse takes a GPS ping from every van every 2 seconds and matches it to the
 
 **Author:** Sanjay Nalluri, IIT Kharagpur
 
-🔗 **Live dashboard:** _add your Vercel link here_ · **API:** _add your Railway link here_
+🔗 **Live dashboard:** https://fleetpulse-delta-liard.vercel.app · **API:** https://fleetpulse-production-5c851e0d.up.railway.app/api/stats
 
 ---
 
